@@ -1,0 +1,6 @@
+#map { height: 520px; }
+body { font-feature-settings: "ss01" 1; }
+.leaflet-container { border-radius: 0.5rem; }
+.leaflet-popup-content-wrapper { border-radius: 0.5rem; }
+.card { border: 0; }
+.card-header { border-bottom: 1px solid rgba(0,0,0,0.06); }
